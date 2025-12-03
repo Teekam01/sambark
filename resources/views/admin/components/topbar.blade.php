@@ -1,0 +1,69 @@
+ <div class="app-header-area">
+     <header class="app-header" id="header">
+         <div class="app-header-inner">
+             <div class="app-header-left">
+                 <div class="d-flex align-center gap-15">
+                     <div class="app-header-element">
+                         <a class="sidebar-toggle-bar" id="sidebarToggle" href="javascript:void(0);">
+                             <div class="sidebar-menu-bar">
+                                 <span></span>
+                                 <span></span>
+                                 <span></span>
+                             </div>
+                         </a>
+                     </div>
+                     <div class="app-header-ls-logo">
+                         <!-- large screen logo -->
+                         <a class="app-header-ls-dark-logo" href="index-2.html">
+                             <img src="{{ URL::asset('assets/admin/images/logo/logo-black.svg') }}" alt="image">
+                         </a>
+                         <a class="app-header-ls-light-logo" href="index-2.html">
+                             <img src="{{ URL::asset('assets/admin/images/logo/logo-white.svg') }}" alt="image">
+                         </a>
+                     </div>
+                     <div class="app-header-mobile-logo">
+                         <a class="app-header-dark-logo" href="index-2.html">
+                             <img src="{{ URL::asset('assets/admin/images/logo/mobile-logo.svg') }}" alt="image">
+                         </a>
+                         <a class="app-header-light-logo" href="index-2.html">
+                             <img src="{{ URL::asset('assets/admin/images/logo/mobile-logo-light.svg') }}"
+                                 alt="image">
+                         </a>
+                     </div>
+                 </div>
+
+             </div>
+             <div class="app-header-right">
+                 <div class="app-header-search-modal">
+                     <button type="button" class="app-header-circle" data-bs-toggle="modal"
+                         data-bs-target="#searchModal">
+                         <i class="ri-search-line"></i>
+                     </button>
+                 </div>
+
+                 <div class="app-header-user">
+                     <div class="dropdown">
+                         <a class="dropdown-toggle" href="javascript:void(0);" role="button" data-bs-toggle="dropdown"
+                             aria-expanded="false">
+                             <div class="author">
+                                 <div class="author-thumb">
+                                     <img src="{{ URL::asset('assets/admin/images/avatar/avatar-thumb-001.webp') }}"
+                                         alt="user">
+                                 </div>
+                                 <h6 class="author-name lh-1">{{ Auth::user()->name ?? '' }}</h6>
+                             </div>
+                         </a>
+                         <ul class="dropdown-menu">
+                             <a href="javascript:void(0)" data-url="{{ route('admin.logout') }}" data-method="POST"
+                                 class="click_ajax_button">
+                                 <i class="ri-logout-circle-line"></i> Logout
+                             </a>
+
+                         </ul>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </header>
+     <div class="body__overlay"></div>
+ </div>
