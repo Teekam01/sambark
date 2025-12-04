@@ -23,8 +23,8 @@ A multi-role URL shortening service built with Laravel featuring role-based acce
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/url-shortener.git
-cd url-shortener
+git clone https://github.com/Teekam01/sambark.git
+cd sambark
 ```
 
 ### 2. Install Dependencies
